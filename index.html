@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brightly | Home cleaning in Melbourne</title>
+  <meta name="description" content="Get an instant estimate for regular, deep or end of lease cleaning in Melbourne. Choose your rooms, extras and schedule with Brightly.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="settings.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6.8 3H4.4a2 2 0 0 0-2 2.2 18.2 18.2 0 0 0 16.5 16.4 2 2 0 0 0 2.1-2v-2.5a2 2 0 0 0-1.6-2l-3.1-.8a2 2 0 0 0-1.9.5l-1.3 1.3a14 14 0 0 1-5.2-5.2l1.4-1.4a2 2 0 0 0 .5-2l-.9-3A2 2 0 0 0 6.8 3Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="sparkle" viewBox="0 0 32 32"><path d="M16 1C14 12 12 14 1 16c11 2 13 4 15 15 2-11 4-13 15-15C20 14 18 12 16 1Z"/></symbol>
+    <symbol id="home" viewBox="0 0 32 32"><path d="m3 15 11.6-10a2 2 0 0 1 2.8 0L29 15M6.3 12.5V26a2 2 0 0 0 2 2h15.4a2 2 0 0 0 2-2V12.5"/><path d="M16 23.1s-5-3.1-5-6a2.75 2.75 0 0 1 5-1.6 2.75 2.75 0 0 1 5 1.6c0 2.9-5 6-5 6Z"/></symbol>
+    <symbol id="spray" viewBox="0 0 32 32"><path d="M5 4.5h12v4l-4 2v3H8v-6H5zM8 13.5h5c0 4 4.5 5 4.5 9.5v3.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V23c0-4 4-6 4-9.5ZM15 10l3 4M20 6.4h1m3.5-1 2-.6M24.5 8l2 .8"/><path d="M24.5 15c.8 4.1 1.4 4.7 5.2 5.6-3.8.8-4.4 1.5-5.2 5.4-.9-3.9-1.5-4.6-5.3-5.4 3.8-.9 4.4-1.5 5.3-5.6Z"/></symbol>
+    <symbol id="calendar" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6m12-6v6M4 13h24m-17 7 3.3 3.2 6.7-6.6"/></symbol>
+    <symbol id="price" viewBox="0 0 32 32"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H16a3 3 0 0 1 2 .9l10 10a3 3 0 0 1 0 4.2L19.1 28a3 3 0 0 1-4.2 0l-10-10a3 3 0 0 1-.9-2Z"/><circle cx="10.3" cy="10.3" r="1.8"/><path d="m14.7 19 2.3 2.3 4.8-5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+  </svg>
+
+  <header class="header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Brightly home"><img src="assets/mark.svg" width="42" height="42" alt="">Brightly</a>
+      <nav aria-label="Main" id="navigation">
+        <div class="services-nav">
+          <button type="button" id="service-toggle" aria-expanded="false" aria-controls="service-menu">
+            Services <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+          </button>
+          <div id="service-menu" hidden>
+            <a href="#services">All services <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button data-service="regular">Regular cleaning</button>
+            <button data-service="deep">Deep cleaning</button>
+            <button data-service="lease">End of lease cleaning</button>
+          </div>
+        </div>
+        <a href="#how-it-works">How it works</a>
+        <a href="#about">About us</a>
+        <a href="#faqs">FAQs</a>
+        <a class="phone mobile-phone" data-phone><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone" data-phone><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></a>
+        <button class="button primary" data-quote>Get a quote <svg class="icon angled" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button id="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-photo">
+        <img fetchpriority="high" src="assets/kitchen.webp" alt="A cleaner in a blue polo polishing a sunlit kitchen bench" width="1672" height="941">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Melbourne, VIC</p>
+          <h1 id="headline">A cleaner home,<br><span>a happier <span class="underline">you.<svg aria-hidden="true" viewBox="0 0 180 23" preserveAspectRatio="none"><path d="M3 15C46 3 123-3 173 7Q180 9 179 13C177 17 175 16 169 15 125 9 67 10 8 22 0 24-3 18 3 15Z"/></svg></span></span></h1>
+          <p class="intro">Professional home cleaning across Melbourne, from regular visits to one-off deep cleans.</p>
+          <div class="hero-actions">
+            <button class="button primary" data-quote>Get a free quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <a href="#services" class="button secondary">Our services <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <svg aria-hidden="true" class="glints" viewBox="0 0 80 80">
+          <use href="#sparkle" width="50" height="55" x="0" y="24"/>
+          <use href="#sparkle" width="29" height="32" x="44" y="3"/>
+        </svg>
+        <svg aria-hidden="true" class="sticker" viewBox="0 0 140 140">
+          <defs>
+            <path id="curve-top" d="M18 70a52 52 0 0 1 104 0"/>
+            <path id="curve-bottom" d="M8.5 70a61.5 61.5 0 0 0 123 0"/>
+          </defs>
+          <circle cx="70" cy="70" r="69" fill="#ffde67"/>
+          <text><textPath href="#curve-top" startOffset="50%">FRESH &amp; CLEAN</textPath></text>
+          <text><textPath href="#curve-bottom" startOffset="50%">EVERY TIME</textPath></text>
+          <use href="#sparkle" x="7" y="66" width="13" height="13"/>
+          <use href="#sparkle" x="120" y="66" width="13" height="13"/>
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4.8">
+            <path d="M39 76c6 32 53 35 62 0"/>
+            <path d="M35 78q3-2 8-3m54 0q5 1 8 3" stroke-width="3.5"/>
+          </g>
+          <ellipse cx="58" cy="59" rx="4.4" ry="10.8"/><ellipse cx="82" cy="59" rx="4.4" ry="10.8"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Why choose Brightly">
+      <ul class="wrap">
+        <li><span class="bubble"><svg class="icon" aria-hidden="true"><use href="#home"/></svg></span><div><h2>Local team</h2><p>Melbourne based</p></div></li>
+        <li><span class="bubble"><svg class="icon" aria-hidden="true"><use href="#spray"/></svg></span><div><h2>Supplies included</h2><p>We bring everything</p></div></li>
+        <li><span class="bubble"><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg></span><div><h2>Flexible scheduling</h2><p>One-off or recurring</p></div></li>
+        <li><span class="bubble"><svg class="icon" aria-hidden="true"><use href="#price"/></svg></span><div><h2>Upfront pricing</h2><p>Instant estimates</p></div></li>
+      </ul>
+    </section>
+
+    <section class="wrap section services" id="services">
+      <div class="section-heading">
+        <h2>Our cleaning services</h2>
+        <p>Find the right clean for your home.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/regular.webp" alt="Bright living room with clean floors and a freshly tidied sofa" width="718" height="537" loading="lazy">
+          <div class="card-body">
+            <h3>Regular cleaning</h3>
+            <p>Keep the dust, dishes and floors under control with a weekly, fortnightly or one-off visit.</p>
+            <button data-service="regular" aria-label="What's included in regular cleaning">What’s included <svg class="icon angled" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/deep.webp" alt="A chrome kitchen tap being polished by hand" width="718" height="537" loading="lazy">
+          <div class="card-body">
+            <h3>Deep cleaning</h3>
+            <p>Give the spots that get missed a little extra attention, from skirting boards to shower screens.</p>
+            <button data-service="deep" aria-label="What's included in deep cleaning">What’s included <svg class="icon angled" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/end-of-lease.webp" alt="A freshly cleaned apartment ready for handover" width="718" height="537" loading="lazy">
+          <div class="card-body">
+            <h3>End of lease cleaning</h3>
+            <p>Leave your empty place ready for inspection with a thorough clean before you hand back the keys.</p>
+            <button data-service="lease" aria-label="What's included in end of lease cleaning">What’s included <svg class="icon angled" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="how section" id="how-it-works">
+      <div class="wrap">
+        <div class="section-heading"><h2>How it works</h2></div>
+        <ol class="steps">
+          <li><span>1</span><h3>Choose your clean</h3><p>Pick a service, tell us how many rooms you have and get an instant estimate.</p></li>
+          <li><span>2</span><h3>Arrange a time</h3><p>Tell us your preferred day. We’ll confirm the time and price by phone or email.</p></li>
+          <li><span>3</span><h3>Enjoy your home</h3><p>We bring our kit and work through your checklist. You get the time back.</p></li>
+        </ol>
+        <button class="button primary" data-quote>Get a free quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+
+    <section class="wrap section about" id="about">
+      <img src="assets/team.webp" alt="Two cleaners sharing a smile as they work in a kitchen" width="718" height="537" loading="lazy">
+      <div>
+        <p class="label">About Brightly</p>
+        <h2>Local to Melbourne.<br>Here for the little things.</h2>
+        <p>The fingerprints on the fridge. The dust along the skirting boards. The crumbs that find their way under the sofa. We take care of the jobs that keep finding their way back onto your weekend list.</p>
+        <p>Tell us which rooms matter most, where the dog likes to nap or which products you prefer. We’ll plan your clean around the way you live.</p>
+        <a class="phone" data-phone><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></a>
+      </div>
+    </section>
+
+    <section class="wrap section faqs" id="faqs">
+      <div>
+        <h2>Frequently asked questions</h2>
+        <p>Have a different question?</p>
+        <a class="text-link" data-email>Email our team <svg class="icon angled" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="questions">
+        <details>
+          <summary>Which areas do you cover?</summary>
+          <p>We clean homes in Melbourne and surrounding suburbs. Include your suburb in your request so we can confirm availability in your area.</p>
+        </details>
+        <details>
+          <summary>Do I need to provide cleaning supplies?</summary>
+          <p>We bring cleaning products, a vacuum, a mop and fresh cloths. If you have a favourite product or a surface that needs special care, let us know before the visit.</p>
+        </details>
+        <details>
+          <summary>How much will my clean cost?</summary>
+          <p>The price depends on the service, the number of bedrooms and bathrooms, how often we visit and any extras. <button class="inline-link" data-quote>Get an instant estimate</button> and we’ll confirm the final price with you before booking.</p>
+        </details>
+        <details>
+          <summary>Do I have to be home during the clean?</summary>
+          <p>You’re welcome to stay or head out. If you’ll be away, arrange access directly with the team once your booking is confirmed.</p>
+        </details>
+        <details>
+          <summary>Can I change my cleaning day?</summary>
+          <p>Call or email us with your current booking and a preferred new date. We’ll check the schedule and confirm the change with you.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="wrap">
+        <h2>Ready for a cleaner home?</h2>
+        <button class="button light" data-quote>Get a free quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="footer-main">
+      <a href="#top" class="brand" aria-label="Brightly home"><img src="assets/mark.svg" width="42" height="42" alt="">Brightly</a>
+      <a class="phone" data-phone><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></a>
+      <a class="phone" data-email><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span></span></a>
+    </div>
+    <div class="footer-meta">
+      <small>© <span id="year"></span> Brightly. Melbourne, VIC.</small>
+      <a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="service-dialog" aria-labelledby="service-title">
+    <button class="dismiss" aria-label="Close service details" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <p class="label">What’s included</p>
+    <h2 id="service-title"></h2>
+    <ul id="service-list"></ul>
+    <p class="note" id="service-note"></p>
+    <button class="button primary" id="price-service">Get a quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </dialog>
+
+  <dialog id="quote-dialog" aria-labelledby="quote-title">
+    <button class="dismiss" aria-label="Close estimate" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <p class="label" id="quote-step">Step 1 of 2</p>
+    <h2 id="quote-title" tabindex="-1">Get a free quote</h2>
+    <form id="estimate">
+      <label for="service">Cleaning service</label>
+      <select id="service" name="service">
+        <option value="regular">Regular cleaning</option>
+        <option value="deep">Deep cleaning</option>
+        <option value="lease">End of lease cleaning</option>
+      </select>
+      <fieldset id="frequency-options">
+        <legend>How often?</legend>
+        <div class="choices">
+          <label><input type="radio" name="frequency" value="once" checked><span>One-off</span></label>
+          <label><input type="radio" name="frequency" value="weekly"><span>Weekly <small id="weekly-saving"></small></span></label>
+          <label><input type="radio" name="frequency" value="fortnightly"><span>Fortnightly <small id="fortnightly-saving"></small></span></label>
+        </div>
+      </fieldset>
+      <div class="rooms">
+        <div>
+          <label for="bedrooms">Bedrooms</label>
+          <div class="counter">
+            <button type="button" data-delta="-1" aria-label="Remove bedroom"><svg class="icon" aria-hidden="true"><use href="#minus"/></svg></button>
+            <output id="bedrooms">2</output>
+            <button type="button" data-delta="1" aria-label="Add bedroom"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </div>
+        <div>
+          <label for="bathrooms">Bathrooms</label>
+          <div class="counter">
+            <button type="button" data-delta="-1" aria-label="Remove bathroom"><svg class="icon" aria-hidden="true"><use href="#minus"/></svg></button>
+            <output id="bathrooms">1</output>
+            <button type="button" data-delta="1" aria-label="Add bathroom"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <fieldset class="extras">
+        <legend>Optional extras</legend>
+        <label><input type="checkbox" name="oven">Inside oven <span id="oven-price"></span></label>
+        <label><input type="checkbox" name="fridge">Inside fridge <span id="fridge-price"></span></label>
+      </fieldset>
+      <div class="total"><span>Estimated per clean</span><output id="amount" aria-live="polite"></output></div>
+      <button class="button primary" type="submit">Check availability <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </form>
+    <form id="request" hidden>
+      <div id="summary"></div>
+      <label for="suburb">Suburb</label>
+      <input id="suburb" type="text" maxlength="60" autocomplete="address-level2" placeholder="Your Melbourne suburb" required pattern=".*\S.*">
+      <label for="day">Preferred date <span>(optional)</span></label>
+      <input id="day" type="date">
+      <p class="note">This opens a draft in your email app. Send it to request a visit. We’ll reply to confirm the price and availability.</p>
+      <button class="button primary" type="submit">Open email draft <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></button>
+      <div class="request-links">
+        <button type="button" class="text-link" id="edit"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg> Edit quote</button>
+        <button type="button" class="text-link" id="copy"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg> Copy request</button>
+      </div>
+      <p id="request-status" aria-live="polite"></p>
+      <textarea hidden aria-label="Your request to copy" readonly rows="5"></textarea>
+      <a data-email class="request-email"><span></span></a>
+    </form>
+  </dialog>
+</body>
+</html>
